@@ -1,1 +1,1 @@
-[Contributing](https://github.com/RuntimeTools/appmetrics-prometheus/blob/master/CHANGELOG.md)
+[Contributing](https://github.com/RuntimeTools/appmetrics-prometheus/blob/master/CONTRIBUTING.md)
